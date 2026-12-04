@@ -13,3 +13,5 @@ Fixed date format, trimmed spaces, removed 1 duplicate (9993 records).
 
 ## Recommendation
 Test lower discounts on Tables and Bookcases and track profit.
+## Data Source
+https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
